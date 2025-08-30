@@ -1,0 +1,30 @@
+This is the technical writing portfolio of Earl Ayers
+
+
+
+# Sample Stripe API Documentation
+## Introduction
+ -) What is Stripe; What's this API all about; Use this API for ... finance management of online stores...
+## How to Connect to the Stripe API
+... To connect to the Stripe API, you need to use the https://apl.stripe.com base URL.
+You also need to register for an account on stripe.com, to be able to get access...
+
+## How to Authenticate to the Strip API
+go there ... do that ... obtain the API Key.
+Stripe API supports the following types of authentication:
+- bearer token ...
+give an example of how it may look like: 
+
+## Request and Responses of the Stipe API
+What are the requests you can use ...
+What can you expect as a response ...
+
+## Functionality
+What can one do using the Stripe API?
+
+As a developer using the Stripe API, you can:
+- Check the balance on a credit card
+- ...
+
+
+

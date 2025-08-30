@@ -34,3 +34,40 @@ You can use the balance request to find out what's the amount available on the c
 Endpoint for this operation:
 
 `{{baseUrl}}/v1/balance`
+
+Responses will return standard codes.
+
+Response Code `200: OK`
+
+`{
+    "object": "balance",
+    "available": [
+        {
+            "amount": 0,
+            "currency": "gbp",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "livemode": false,
+    "pending": [
+        {
+            "amount": 0,
+            "currency": "gbp",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "refund_and_dispute_prefunding": {
+        "available": [
+            {
+                "amount": 0,
+                "currency": "gbp"
+            }
+        ],`
+
+
+
+

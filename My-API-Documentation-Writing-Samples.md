@@ -34,7 +34,7 @@ As a developer using the Stripe API, you can:
 - Create files
 
 ### Balance
-You can use the balance request to find out what's the amount available on the credit card ... 
+You can use the balance request to find out what's the amount available on the credit card. 
 
 
 `GET` operation is possible only for this request!
